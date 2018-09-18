@@ -18,11 +18,13 @@ Posts a new update.
 
 **Fields** :
 
-`{
-"deviceId": "f36962f4-d379-4cce-9537-a897a2608570",
-"tempratureC": 24,
-"humidity": 52
-}`
+```json
+{
+    "deviceId": "f36962f4-d379-4cce-9537-a897a2608570",
+    "tempratureC": 24,
+    "humidity": 52
+}
+```
 
 `GET:
 https://weather-station-sma.azurewebsites.net/api/weatherupdates/device/f36962f4-d379-4cce-9537-a897a2608578`
