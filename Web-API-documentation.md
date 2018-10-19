@@ -26,7 +26,7 @@ Posts a new update.
 ```json
 {
     "deviceId": "f36962f4-d379-4cce-9537-a897a2608570",
-    "tempratureC": 24,
+    "temperatureC": 24,
     "humidity": 52
 }
 ```
