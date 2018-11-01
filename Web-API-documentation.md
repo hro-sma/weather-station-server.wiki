@@ -31,19 +31,24 @@ http://hro-sma.nl/api/weatherupdates/device/{device_id}?FromDate=1536581309&ToDa
 
 Voor alle updates van een specifieke device tussen 10/09/2018 en 17/09/2018 (timespan is maximaal 72 hrs)
 
-## Aanmaken weeerupdates
+## Aanmaken weerupdates
 `POST: http://hro-sma.nl/api/weatherupdates/`
 
-Voeg een weerudate toe. Dit endpoint is één maal per 5 minuten aan te roepen.
+Voeg een weerudate toe. Dit endpoint is één maal per 5 minuten aan te roepen. De header `X-Device-Id` maakt het mogelijk om met meerdere weerstations vanaf één IP addres weerdata te uploaden.
+
+**Headers** :
+```
+X-Device-Id f36962f4-d379-4cce-9537-a897a2608570
+```
 
 **Fields** :
 
 ```json
 {
     "deviceId": "f36962f4-d379-4cce-9537-a897a2608570",
-    "TemperatureC": 24,
-    "Humidity": 52,
-    "Windspeed": 25
+    "temperatureC": 24,
+    "humidity": 52,
+    "windspeed": 25
 }
 ```
 
