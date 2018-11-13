@@ -1,7 +1,7 @@
 # Web API documentatie
 Deze pagina bevat een documentatie van alle endpoints met een korte omschrijving.
 
-## Uphalen weerupdates
+## Ophalen weerupdates
 `GET: http://hro-sma.nl/api/weatherupdates/`
 
 Haal **alle** weerupdates op van de afgelopen 24 uur
@@ -34,7 +34,7 @@ Voor alle updates van een specifieke device tussen 10/09/2018 en 17/09/2018 (tim
 ## Aanmaken weerupdates
 `POST: http://hro-sma.nl/api/weatherupdates/`
 
-Voeg een weerudate toe. Dit endpoint is één maal per 5 minuten aan te roepen. De header `X-Device-Id` maakt het mogelijk om met meerdere weerstations vanaf één IP addres weerdata te uploaden.
+Voeg een weerupdate toe. Dit endpoint is één maal per 5 minuten aan te roepen. De header `X-Device-Id` maakt het mogelijk om met meerdere weerstations vanaf één IP adres weerdata te uploaden.
 
 **Headers** :
 ```
